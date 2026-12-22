@@ -2311,6 +2311,48 @@
       "_battleLiveRequiredScore": 16932925
     },
     {
+      "_id": 379,
+      "_group": 1100065,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 380,
+      "_group": 1100065,
+      "_liveScoreRank": 3,
+      "_requiredScore": 636982,
+      "_battleLiveRequiredScore": 1159049
+    },
+    {
+      "_id": 381,
+      "_group": 1100065,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2108204,
+      "_battleLiveRequiredScore": 4495826
+    },
+    {
+      "_id": 382,
+      "_group": 1100065,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4799268,
+      "_battleLiveRequiredScore": 11297129
+    },
+    {
+      "_id": 383,
+      "_group": 1100065,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6685169,
+      "_battleLiveRequiredScore": 15590365
+    },
+    {
+      "_id": 384,
+      "_group": 1100065,
+      "_liveScoreRank": 7,
+      "_requiredScore": 8258956,
+      "_battleLiveRequiredScore": 19787346
+    },
+    {
       "_id": 385,
       "_group": 1100066,
       "_liveScoreRank": 2,
@@ -2645,6 +2687,48 @@
       "_liveScoreRank": 7,
       "_requiredScore": 8770711,
       "_battleLiveRequiredScore": 18271397
+    },
+    {
+      "_id": 451,
+      "_group": 1100077,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 452,
+      "_group": 1100077,
+      "_liveScoreRank": 3,
+      "_requiredScore": 495393,
+      "_battleLiveRequiredScore": 1050134
+    },
+    {
+      "_id": 453,
+      "_group": 1100077,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2012577,
+      "_battleLiveRequiredScore": 3500950
+    },
+    {
+      "_id": 454,
+      "_group": 1100077,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4521515,
+      "_battleLiveRequiredScore": 10149397
+    },
+    {
+      "_id": 455,
+      "_group": 1100077,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6300062,
+      "_battleLiveRequiredScore": 13863752
+    },
+    {
+      "_id": 456,
+      "_group": 1100077,
+      "_liveScoreRank": 7,
+      "_requiredScore": 7767957,
+      "_battleLiveRequiredScore": 17845345
     },
     {
       "_id": 463,
@@ -3359,6 +3443,48 @@
       "_liveScoreRank": 7,
       "_requiredScore": 8132410,
       "_battleLiveRequiredScore": 18305857
+    },
+    {
+      "_id": 571,
+      "_group": 1100099,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 572,
+      "_group": 1100099,
+      "_liveScoreRank": 3,
+      "_requiredScore": 516650,
+      "_battleLiveRequiredScore": 686945
+    },
+    {
+      "_id": 573,
+      "_group": 1100099,
+      "_liveScoreRank": 4,
+      "_requiredScore": 1927825,
+      "_battleLiveRequiredScore": 3352328
+    },
+    {
+      "_id": 574,
+      "_group": 1100099,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4924500,
+      "_battleLiveRequiredScore": 8565212
+    },
+    {
+      "_id": 575,
+      "_group": 1100099,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6882932,
+      "_battleLiveRequiredScore": 12256802
+    },
+    {
+      "_id": 576,
+      "_group": 1100099,
+      "_liveScoreRank": 7,
+      "_requiredScore": 8486629,
+      "_battleLiveRequiredScore": 15133325
     },
     {
       "_id": 589,
@@ -4115,6 +4241,174 @@
       "_liveScoreRank": 7,
       "_requiredScore": 8810408,
       "_battleLiveRequiredScore": 16745612
+    },
+    {
+      "_id": 703,
+      "_group": 1100119,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 704,
+      "_group": 1100119,
+      "_liveScoreRank": 3,
+      "_requiredScore": 526885,
+      "_battleLiveRequiredScore": 884307
+    },
+    {
+      "_id": 705,
+      "_group": 1100119,
+      "_liveScoreRank": 4,
+      "_requiredScore": 1801658,
+      "_battleLiveRequiredScore": 3648443
+    },
+    {
+      "_id": 706,
+      "_group": 1100119,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4853457,
+      "_battleLiveRequiredScore": 8739610
+    },
+    {
+      "_id": 707,
+      "_group": 1100119,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6808028,
+      "_battleLiveRequiredScore": 12231020
+    },
+    {
+      "_id": 708,
+      "_group": 1100119,
+      "_liveScoreRank": 7,
+      "_requiredScore": 8397005,
+      "_battleLiveRequiredScore": 15493542
+    },
+    {
+      "_id": 709,
+      "_group": 1100120,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 710,
+      "_group": 1100120,
+      "_liveScoreRank": 3,
+      "_requiredScore": 685235,
+      "_battleLiveRequiredScore": 1293318
+    },
+    {
+      "_id": 711,
+      "_group": 1100120,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2031485,
+      "_battleLiveRequiredScore": 4104366
+    },
+    {
+      "_id": 712,
+      "_group": 1100120,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4390190,
+      "_battleLiveRequiredScore": 9585395
+    },
+    {
+      "_id": 713,
+      "_group": 1100120,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6090168,
+      "_battleLiveRequiredScore": 13421684
+    },
+    {
+      "_id": 714,
+      "_group": 1100120,
+      "_liveScoreRank": 7,
+      "_requiredScore": 7507881,
+      "_battleLiveRequiredScore": 16493222
+    },
+    {
+      "_id": 715,
+      "_group": 1100121,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 716,
+      "_group": 1100121,
+      "_liveScoreRank": 3,
+      "_requiredScore": 492839,
+      "_battleLiveRequiredScore": 1014515
+    },
+    {
+      "_id": 717,
+      "_group": 1100121,
+      "_liveScoreRank": 4,
+      "_requiredScore": 1424461,
+      "_battleLiveRequiredScore": 2827221
+    },
+    {
+      "_id": 718,
+      "_group": 1100121,
+      "_liveScoreRank": 5,
+      "_requiredScore": 5077126,
+      "_battleLiveRequiredScore": 10681741
+    },
+    {
+      "_id": 719,
+      "_group": 1100121,
+      "_liveScoreRank": 6,
+      "_requiredScore": 7154757,
+      "_battleLiveRequiredScore": 14933355
+    },
+    {
+      "_id": 720,
+      "_group": 1100121,
+      "_liveScoreRank": 7,
+      "_requiredScore": 8860846,
+      "_battleLiveRequiredScore": 19099359
+    },
+    {
+      "_id": 721,
+      "_group": 1100122,
+      "_liveScoreRank": 2,
+      "_requiredScore": 0,
+      "_battleLiveRequiredScore": 0
+    },
+    {
+      "_id": 722,
+      "_group": 1100122,
+      "_liveScoreRank": 3,
+      "_requiredScore": 626977,
+      "_battleLiveRequiredScore": 1092692
+    },
+    {
+      "_id": 723,
+      "_group": 1100122,
+      "_liveScoreRank": 4,
+      "_requiredScore": 2031946,
+      "_battleLiveRequiredScore": 3429912
+    },
+    {
+      "_id": 724,
+      "_group": 1100122,
+      "_liveScoreRank": 5,
+      "_requiredScore": 4693343,
+      "_battleLiveRequiredScore": 8445988
+    },
+    {
+      "_id": 725,
+      "_group": 1100122,
+      "_liveScoreRank": 6,
+      "_requiredScore": 6444195,
+      "_battleLiveRequiredScore": 11357766
+    },
+    {
+      "_id": 726,
+      "_group": 1100122,
+      "_liveScoreRank": 7,
+      "_requiredScore": 7958718,
+      "_battleLiveRequiredScore": 14256448
     }
   ]
 }

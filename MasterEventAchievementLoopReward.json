@@ -53,6 +53,33 @@
       "_rewardIds": [
         123
       ]
+    },
+    {
+      "_id": 7,
+      "_eventId": 7,
+      "_loopStartEventPoint": 2000000,
+      "_loopEventPoint": 1000000,
+      "_rewardIds": [
+        514
+      ]
+    },
+    {
+      "_id": 8,
+      "_eventId": 8,
+      "_loopStartEventPoint": 2000000,
+      "_loopEventPoint": 1000000,
+      "_rewardIds": [
+        513
+      ]
+    },
+    {
+      "_id": 9,
+      "_eventId": 9,
+      "_loopStartEventPoint": 2000000,
+      "_loopEventPoint": 1000000,
+      "_rewardIds": [
+        577
+      ]
     }
   ]
 }

@@ -521,12 +521,20 @@
       "_cueSheetName": "A_Aoihitominonakani"
     },
     {
+      "_id": 1300000000099,
+      "_cueSheetName": "M_Kaisou"
+    },
+    {
       "_id": 1300000000102,
       "_cueSheetName": "Y_Shinzinrui"
     },
     {
       "_id": 1300000000104,
       "_cueSheetName": "I_HohoeminoBakudan"
+    },
+    {
+      "_id": 1300000000065,
+      "_cueSheetName": "Y_Zuuttoissho"
     },
     {
       "_id": 1300000000070,
@@ -551,6 +559,10 @@
     {
       "_id": 1300000000076,
       "_cueSheetName": "Mi_Lower"
+    },
+    {
+      "_id": 1300000000077,
+      "_cueSheetName": "Mi_Dramaturgy"
     },
     {
       "_id": 1300000000082,
@@ -667,6 +679,22 @@
     {
       "_id": 1300000000117,
       "_cueSheetName": "Y_KeepOn"
+    },
+    {
+      "_id": 1300000000119,
+      "_cueSheetName": "Mi_HanshouhaHairi"
+    },
+    {
+      "_id": 1300000000120,
+      "_cueSheetName": "M_Candle"
+    },
+    {
+      "_id": 1300000000121,
+      "_cueSheetName": "A_DIVINE"
+    },
+    {
+      "_id": 1300000000122,
+      "_cueSheetName": "I_RideOnPride"
     },
     {
       "_id": 1400000000001,
@@ -877,6 +905,10 @@
       "_cueSheetName": "Y_Undead_short"
     },
     {
+      "_id": 1400000000065,
+      "_cueSheetName": "Y_Zuuttoissho_short"
+    },
+    {
       "_id": 1400000000069,
       "_cueSheetName": "Mi_Kishikaisen_short"
     },
@@ -909,6 +941,10 @@
       "_cueSheetName": "A_Aoihitominonakani_short"
     },
     {
+      "_id": 1400000000099,
+      "_cueSheetName": "M_Kaisou_short"
+    },
+    {
       "_id": 1400000000102,
       "_cueSheetName": "Y_Shinzinrui_short"
     },
@@ -939,6 +975,10 @@
     {
       "_id": 1400000000076,
       "_cueSheetName": "Mi_Lower_short"
+    },
+    {
+      "_id": 1400000000077,
+      "_cueSheetName": "Mi_Dramaturgy_short"
     },
     {
       "_id": 1400000000082,
@@ -1055,6 +1095,22 @@
     {
       "_id": 1400000000117,
       "_cueSheetName": "Y_KeepOn_short"
+    },
+    {
+      "_id": 1400000000119,
+      "_cueSheetName": "Mi_HanshouhaHairi_short"
+    },
+    {
+      "_id": 1400000000120,
+      "_cueSheetName": "M_Candle_short"
+    },
+    {
+      "_id": 1400000000121,
+      "_cueSheetName": "A_DIVINE_short"
+    },
+    {
+      "_id": 1400000000122,
+      "_cueSheetName": "I_RideOnPride_short"
     },
     {
       "_id": 2301001000001,
@@ -1529,6 +1585,46 @@
       "_cueSheetName": "VoiceRealLive_15"
     },
     {
+      "_id": 3400000000016,
+      "_cueSheetName": "VoiceRealLive_16"
+    },
+    {
+      "_id": 3400000000017,
+      "_cueSheetName": "VoiceRealLive_17"
+    },
+    {
+      "_id": 3400000000018,
+      "_cueSheetName": "VoiceRealLive_18"
+    },
+    {
+      "_id": 3400000000019,
+      "_cueSheetName": "VoiceRealLive_19"
+    },
+    {
+      "_id": 3400000000020,
+      "_cueSheetName": "VoiceRealLive_20"
+    },
+    {
+      "_id": 3400000000021,
+      "_cueSheetName": "VoiceRealLive_21"
+    },
+    {
+      "_id": 3400000000022,
+      "_cueSheetName": "VoiceRealLive_22"
+    },
+    {
+      "_id": 3400000000023,
+      "_cueSheetName": "VoiceRealLive_23"
+    },
+    {
+      "_id": 3400000000024,
+      "_cueSheetName": "VoiceRealLive_24"
+    },
+    {
+      "_id": 3400000000025,
+      "_cueSheetName": "VoiceRealLive_25"
+    },
+    {
       "_id": 3202001000051,
       "_cueSheetName": "VoiceGacha_01_00051"
     },
@@ -1631,6 +1727,34 @@
     {
       "_id": 3202001000082,
       "_cueSheetName": "VoiceGacha_01_00082"
+    },
+    {
+      "_id": 3202020000083,
+      "_cueSheetName": "VoiceGacha_20_00083"
+    },
+    {
+      "_id": 3202016000084,
+      "_cueSheetName": "VoiceGacha_16_00084"
+    },
+    {
+      "_id": 3202002000086,
+      "_cueSheetName": "VoiceGacha_02_00086"
+    },
+    {
+      "_id": 3202004000087,
+      "_cueSheetName": "VoiceGacha_04_00087"
+    },
+    {
+      "_id": 3202018000092,
+      "_cueSheetName": "VoiceGacha_18_00092"
+    },
+    {
+      "_id": 3202024000089,
+      "_cueSheetName": "VoiceGacha_24_00089"
+    },
+    {
+      "_id": 3202022000090,
+      "_cueSheetName": "VoiceGacha_22_00090"
     },
     {
       "_id": 2100000000001,
